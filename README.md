@@ -15,8 +15,6 @@ Release artifacts may include:
 | Platform | Common artifact formats |
 |---|---|
 | Windows | `.msi`, `.exe` |
-| macOS | `.dmg`, `.zip` |
-| Linux | `.AppImage`, `.deb` |
 
 Formats vary by release and platform support.
 
@@ -28,17 +26,11 @@ Formats vary by release and platform support.
 4. Run the installer or extract the package and launch Yith.
 5. Review your operating system's application security prompt when opening a newly downloaded desktop application.
 
-### macOS
-
-Open the `.dmg`, drag Yith to Applications, and launch it from Applications. If Gatekeeper displays a security warning, review the downloaded application's signature and provenance before proceeding.
 
 ### Windows
 
 Run the `.msi` or `.exe` installer and follow the setup prompts. Keep Windows protected by downloading only release artifacts published in this repository.
 
-### Linux
-
-Install the `.deb` package using your distribution's package manager, or set the `.AppImage` executable and run it locally. AppImage requirements vary by desktop environment and distribution.
 
 ## Local data and privacy
 
