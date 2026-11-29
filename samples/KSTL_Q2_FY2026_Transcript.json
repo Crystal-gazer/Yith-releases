@@ -1,0 +1,33 @@
+{
+  "company_name": "Kestrel AI Systems Inc.",
+  "filing_date": "2026-08-07",
+  "prepared_remarks": [
+    {
+      "speaker": "Elena Vance (CEO)",
+      "page": 1,
+      "text": "While Q2 revenue of $1,565.0M was in line with $1,560.0M guidance, CoWoS-L substrate bottlenecks and extended 3nm qualification cycles are constraining H2 deliveries. Accordingly, we are trimming full-year FY2026 revenue guidance from $6,450.0M to $6,280.0M."
+    },
+    {
+      "speaker": "Marcus Thorne (CFO)",
+      "page": 4,
+      "text": "Free Cash Flow was $148.0M in Q2, and we are revising down full-year FY2026 Free Cash Flow guidance from $920.0M to $760.0M due to elevated $280.0M foundry reservation prepayments and extended inventory staging."
+    },
+    {
+      "speaker": "IR Shareholder Portal (Management-Curated Q&A) -> Marcus Thorne (CFO)",
+      "page": 5,
+      "text": "Topic: 1.6T Optical TAM & CoWoS Reservation Framing\nQuestion: Pre-submitted investor relations prompt asking management to frame multi-year 1.6T optical TAM and foundry capacity positioning.\nAnswer: Our $280.0M CoWoS-L capacity reservation secures multi-year 1.6T PAM4 optical DSP and custom silicon supply across tier-one cloud clusters through FY2028."
+    }
+  ],
+  "analyst_qa": [
+    {
+      "speaker": "Priya Nair (Morgan Stanley) -> Elena Vance (CEO)",
+      "page": 9,
+      "text": "Topic: 3nm ASIC Tape-Out Slip & Milestone Holdbacks\nQuestion: Asked whether the 6-week 3nm ASIC tape-out slip pushes Q4 volume into FY2027 and whether Customer A triggered milestone holdbacks.\nAnswer: We are extraordinarily excited about our broad architectural roadmap across all four hyperscale engagements. We never comment on quarter-to-quarter wafer schedules for individual programs and decline to quantify customer milestone mechanics."
+    },
+    {
+      "speaker": "David Cho (Bernstein) -> Marcus Thorne (CFO)",
+      "page": 11,
+      "text": "Topic: DIO Surge (+14 Days) & 3.0% Reserve Adequacy\nQuestion: Challenged the 14-day DIO increase against the lowered 3.0% inventory obsolescence reserve and potential 5nm write-down exposure.\nAnswer: David, the DIO increase is primarily 3nm work-in-process and CoWoS-L substrates staged against firm Q3 delivery schedules, though year-end SKU velocity remains subject to customer acceptance timing."
+    }
+  ]
+}

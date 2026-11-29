@@ -1,0 +1,23 @@
+{
+  "company_name": "Kestrel AI Systems Inc.",
+  "filing_date": "2026-05-08",
+  "prepared_remarks": [
+    {
+      "speaker": "Elena Vance (CEO)",
+      "page": 1,
+      "text": "Q1 FY2026 revenue of $1,540.0M beat our $1,480.0M midpoint guidance (+4.1%), driven by strong demand across 1.6T optical DSP deployments and custom AI accelerators. We are raising full-year FY2026 revenue guidance from $6,200.0M to $6,450.0M backed by non-cancellable H1 backlog visibility."
+    },
+    {
+      "speaker": "Marcus Thorne (CFO)",
+      "page": 3,
+      "text": "Non-GAAP gross margin in Q1 reached 62.4% versus 61.0% guided (+140 bps), supported by favorable optical mix and stable wafer yields. Operating cash flow remained strong at $312.0M."
+    }
+  ],
+  "analyst_qa": [
+    {
+      "speaker": "Harlan Reed (Barclays) -> Marcus Thorne (CFO)",
+      "page": 7,
+      "text": "Topic: Customer A Concentration & Custom ASIC Margin Spread\nQuestion: Asked for Customer A's exact Q1 FY2026 revenue contribution and the structural gross margin spread between custom ASICs and merchant optical DSPs.\nAnswer: Harlan, Customer A accounted for 36.0% of Q1 revenue on initial rack-scale deliveries. Custom compute programs carry roughly 700 bps lower gross margin than our merchant 1.6T optical DSP portfolio during initial volume ramp."
+    }
+  ]
+}

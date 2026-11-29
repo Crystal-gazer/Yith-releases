@@ -1,0 +1,31 @@
+Company: Kestrel AI Systems Inc.
+Form 10-K — Fiscal Year Ended December 31, 2024 (FY2024)
+Ticker: KSTL | Filing Date: 2025-03-14
+
+Item 1A. Risk Factors
+
+Customer Concentration Risk:
+During fiscal 2024, our top three cloud and hyperscale infrastructure customers collectively accounted for 38% of total net revenue, with no single customer exceeding 18% of consolidated net revenue. We enter into non-exclusive master supply agreements that do not contain minimum purchase commitments beyond 90-day rolling firm purchase orders.
+
+Supply Chain & Foundry Dependence:
+We rely on Taiwan Semiconductor Manufacturing Company (TSMC) for substantially all of our 5nm and 3nm wafer fabrication and CoWoS-S advanced packaging capacity. Lead times for advanced substrate and interposer capacity ranged from 18 to 24 weeks during fiscal 2024.
+
+Export Control & Regulatory Environment:
+Our high-speed optical DSP and PCIe Gen5 retimer products are subject to U.S. Export Administration Regulations (EAR). Sales to customers headquartered in restricted jurisdictions represented 7.8% of consolidated revenue in fiscal 2024 and complied with existing BIS licensing thresholds.
+
+Item 7. Management's Discussion and Analysis (MD&A)
+
+Fiscal 2024 Revenue & Gross Margin Overview:
+Consolidated net revenue for fiscal 2024 was $4,410.0M, up 17.5% year-over-year, driven by 800G optical DSP deployments across North American hyperscalers. Consolidated GAAP gross margin was 54.2%.
+
+Critical Accounting Policies — Inventory Valuation & Capitalized Software:
+We record excess and obsolete inventory reserves for components exceeding 12 months of forecasted demand. As of fiscal year-end 2024, our total inventory obsolescence reserve stood at $52.0M, representing 4.6% of gross inventories ($1,130.0M).
+Internal-use and customer-specific firmware/EDA tooling costs meeting technological feasibility under ASC 985-20 are capitalized and amortized on a straight-line basis over an estimated useful life of 3 years. Capitalized software additions in fiscal 2024 totaled $39.0M.
+
+Liquidity & Debt Covenants:
+As of fiscal 2024 year-end, cash and short-term investments totaled $1,080.0M against total principal debt of $2,100.0M. Under our 2023 Credit Agreement, the maximum consolidated net leverage ratio covenant is 3.25x, and Net Leverage ended FY2024 at 1.45x.
+
+Item 8. Consolidated Financial Statements & Non-GAAP Bridge
+
+GAAP to Non-GAAP Operating Income Reconciliation (FY2024):
+GAAP Operating Income for FY2024 was $622.0M (14.1% operating margin). Adjustments included amortization of acquired intangibles ($310.0M), stock-based compensation ($304.0M), and restructuring charges ($21.0M), yielding Non-GAAP Operating Income of $1,257.0M (28.5% margin). Free cash flow was $890.0M after $195.0M in capital expenditures.

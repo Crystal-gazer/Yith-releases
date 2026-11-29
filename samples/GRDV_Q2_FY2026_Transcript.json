@@ -1,0 +1,28 @@
+{
+  "company_name": "GridVault Energy Systems Inc.",
+  "filing_date": "2026-08-12",
+  "prepared_remarks": [
+    {
+      "speaker": "Jonas Lindqvist (CEO)",
+      "page": 1,
+      "text": "Q2 FY2026 revenue of $675.0M beat our $650.0M midpoint guidance (+3.8%), supported by utility microgrid commissioning in Texas and Virginia. We are raising full-year FY2026 revenue guidance from $2,680.0M to $2,780.0M."
+    },
+    {
+      "speaker": "Soren Patel (CFO)",
+      "page": 3,
+      "text": "Gross margin reached 32.5% versus 31.5% guided (+100 bps) as index-linked tariff pass-through clauses took effect. We are also raising full-year FY2026 Free Cash Flow outlook from $235.0M to $265.0M."
+    },
+    {
+      "speaker": "IR Moderator Prompt (Management-Curated Q&A) -> Jonas Lindqvist (CEO)",
+      "page": 4,
+      "text": "Topic: IRA 48C Tax Credit Transfer & Cash Generation\nQuestion: Opening management-curated prompt highlighting domestic manufacturing tax credits and H2 free cash flow conversion.\nAnswer: Under Section 48C domestic transformer milestones, we expect $42.0M in direct tax credit transfers during H2, lifting FY2026 Free Cash Flow guidance to $265.0M."
+    }
+  ],
+  "analyst_qa": [
+    {
+      "speaker": "Claire Bennett (Jefferies) -> Jonas Lindqvist (CEO)",
+      "page": 7,
+      "text": "Topic: RPO Step-Up vs. Substation Transformer Slippage\nQuestion: Asked how much of the $4.19B RPO backlog increase resulted from delayed Q2 shipments versus net new customer awards.\nAnswer: Claire, less than $18.0M shifted from Q2 to Q3 due to substation transformer delays—the vast majority of the $350.0M sequential RPO increase reflects net new hyperscale microgrid awards."
+    }
+  ]
+}
